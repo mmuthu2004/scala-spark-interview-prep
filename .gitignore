@@ -1,0 +1,9 @@
+target/
+.bsp/
+.metals/
+.idea/
+*.class
+*.jar
+project/target/
+project/project/
+.DS_Store
